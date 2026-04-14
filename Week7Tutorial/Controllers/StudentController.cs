@@ -16,7 +16,8 @@ namespace Week7Tutorial.Controllers
                 new Student() { StudentId = 4, StudentName = "Ram", StudentNationality = "Australian", StudentAge = 20 },
                 new Student() { StudentId = 5, StudentName = "Ron", StudentNationality = "Australian", StudentAge = 31 },
                 new Student() { StudentId = 6, StudentName = "Chris", StudentNationality = "Australian", StudentAge = 17 },
-                new Student() { StudentId = 7, StudentName = "Rob", StudentNationality = "Australian", StudentAge = 19 }
+                new Student() { StudentId = 7, StudentName = "Rob", StudentNationality = "Australian", StudentAge = 19 },
+                new Student() { StudentId = 8, StudentName = "David", StudentNationality = "Australian", StudentAge = 20 }
             };
 
             return View(studentList);
